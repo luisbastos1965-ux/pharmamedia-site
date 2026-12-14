@@ -343,10 +343,10 @@ export function KapsulaHome() {
           
           <div className="flex flex-wrap justify-center gap-8 md:gap-14">
             {[
-              { nome: 'Guilherme Rocha', cargo: 'Futuro Técnico Auxiliar de Farmácia', img: '/equipa/guilherme.jpeg' },
-              { nome: 'Marta Costa', cargo: 'Futura Técnica Auxiliar de Farmácia', img: '/equipa/marta.jpeg' },
-              { nome: 'Matilde Martins', cargo: 'Futura Técnica Auxiliar de Farmácia', img: '/equipa/matilde.jpeg' },
-              { nome: 'Sofia Ribeiro', cargo: 'Futura Técnica Auxiliar de Farmácia', img: '/equipa/sofia.jpeg' },
+              { nome: 'Guilherme Rocha', cargo: 'Futuro Técnico Auxiliar de Farmácia', img: '/equipa/Guilherme.jpeg' },
+              { nome: 'Marta Costa', cargo: 'Futura Técnica Auxiliar de Farmácia', img: '/equipa/Marta.jpeg' },
+              { nome: 'Matilde Martins', cargo: 'Futura Técnica Auxiliar de Farmácia', img: '/equipa/Matilde.jpeg' },
+              { nome: 'Sofia Ribeiro', cargo: 'Futura Técnica Auxiliar de Farmácia', img: '/equipa/Sofia.jpeg' },
             ].map((membro, i) => (
               <div key={i} className="group flex flex-col items-center gap-4 transition-all duration-300 hover:-translate-y-2">
                 <div className="h-28 w-28 md:h-32 md:w-32 overflow-hidden rounded-full border-[4px] border-white bg-black shadow-[0_10px_20px_rgba(107,35,202,0.1)] transition-all duration-300 group-hover:border-[#FF7A00] group-hover:shadow-[0_15px_30px_rgba(255,122,0,0.25)]">
